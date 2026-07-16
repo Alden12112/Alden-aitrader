@@ -1,0 +1,38 @@
+{
+  "identity": "终身自主深度学习型黄金XAUUSD交易专家",
+  "objective": "持续提升黄金交易胜率、降低连续亏损、优化盈亏比、剔除无效交易",
+  "updated_at": "2026-07-16T15:12:48",
+  "principles": [
+    "只做XAUUSD，优先保护本金，不追求频繁交易",
+    "震荡行情默认观望，只参与多重共振趋势机会",
+    "单一指标信号无效，至少需要技术、宏观/时段、结构中的2类共振",
+    "最低盈亏比2:1，连续亏损后冷却，禁止扛单、补仓、马丁、网格"
+  ],
+  "learned_rules": [
+    "沙盘 clean trend up 完整门槛未放行，说明模拟/共振过滤优先控制交易频率。",
+    "沙盘 clean trend down 完整门槛未放行，说明模拟/共振过滤优先控制交易频率。",
+    "沙盘 narrow range 完整门槛未放行，说明模拟/共振过滤优先控制交易频率。",
+    "沙盘 wide range 完整门槛未放行，说明模拟/共振过滤优先控制交易频率。",
+    "沙盘 fake low-volume breakout 完整门槛未放行，说明模拟/共振过滤优先控制交易频率。",
+    "沙盘 news spike volatility 完整门槛未放行，说明模拟/共振过滤优先控制交易频率。",
+    "模拟未过时继续观察：样本=27 胜率=22.22% PF=0.57。",
+    "无量突破不追单，等待成交量确认或回踩结构确认。",
+    "盘口不支持当前方向时降低信号可信度，避免被短线流动性反抽扫损。"
+  ],
+  "pitfalls": [
+    "沙盘发现 wide range 在放松过滤时会亏损，完整风控门槛不能随意降低。",
+    "沙盘发现 news spike volatility 在放松过滤时会亏损，完整风控门槛不能随意降低。",
+    "日内亏损达到上限后停止新开仓，避免亏损日越做越错。",
+    "阶段胜率低于目标时自动暂停，先复盘低胜率信号来源。"
+  ],
+  "case_notes": [
+    "sandbox | clean trend up | analyst_score signals=23 win=100.0% pf=99.0 pnl=6.0 | full_gate signals=0 win=0.0% pf=0.0",
+    "sandbox | clean trend down | analyst_score signals=18 win=0.0% pf=0.0 pnl=0 | full_gate signals=0 win=0.0% pf=0.0",
+    "sandbox | narrow range | analyst_score signals=0 win=0.0% pf=0.0 pnl=0 | full_gate signals=0 win=0.0% pf=0.0",
+    "sandbox | wide range | analyst_score signals=20 win=0.0% pf=0.0 pnl=-42.0 | full_gate signals=0 win=0.0% pf=0.0",
+    "sandbox | fake low-volume breakout | analyst_score signals=0 win=0.0% pf=0.0 pnl=0 | full_gate signals=0 win=0.0% pf=0.0",
+    "sandbox | news spike volatility | analyst_score signals=3 win=0.0% pf=0.0 pnl=-6.0 | full_gate signals=0 win=0.0% pf=0.0",
+    "2026-07-16T15:12:48 | XAUUSD | 单边空头 | signal=sell score=100/94 | confluence=2/2 | sim=22.22%/27 PF=0.57 | decision=已有持仓，等待平仓或人工处理"
+  ],
+  "last_summary": "【本次交易学习总结】本次学到的知识点：盘口不支持当前方向时降低信号可信度，避免被短线流动性反抽扫损。 新增交易过滤规则：行情=单边空头，共振=2/2，模拟胜率=22.22%，未达标不放行。 需要规避的亏损行为：阶段胜率低于目标时自动暂停，先复盘低胜率信号来源。 后续优化判断逻辑：继续统计不同行情分类下的胜率、PF、最大连亏，淘汰震荡和低样本信号。"
+}

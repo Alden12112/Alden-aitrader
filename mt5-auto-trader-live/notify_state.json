@@ -1,0 +1,18 @@
+{
+  "open_position_tickets": [
+    "57556087001"
+  ],
+  "open_position_meta": {
+    "57556087001": {
+      "ticket": 57556087001,
+      "identifier": 57556087001,
+      "position_id": 57556087001,
+      "time": 1784195525,
+      "order": 57556087001,
+      "price_open": 4028.82,
+      "volume": 0.01,
+      "type": 1
+    }
+  },
+  "last_daily_report": "2026-07-15"
+}

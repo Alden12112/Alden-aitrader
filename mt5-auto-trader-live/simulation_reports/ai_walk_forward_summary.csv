@@ -1,0 +1,13 @@
+﻿case,kind,mode,signals,closed,wins,losses,win_rate,net_pnl_points,profit_factor
+clean trend up,trend_up,analyst_score_gate,23,1,1,0,100.0,6.0,99.0
+clean trend up,trend_up,full_gate,0,0,0,0,0.0,0,0.0
+clean trend down,trend_down,analyst_score_gate,18,0,0,0,0.0,0,0.0
+clean trend down,trend_down,full_gate,0,0,0,0,0.0,0,0.0
+narrow range,narrow_range,analyst_score_gate,0,0,0,0,0.0,0,0.0
+narrow range,narrow_range,full_gate,0,0,0,0,0.0,0,0.0
+wide range,wide_range,analyst_score_gate,20,14,0,14,0.0,-42.0,0.0
+wide range,wide_range,full_gate,0,0,0,0,0.0,0,0.0
+fake low-volume breakout,fake_breakout,analyst_score_gate,0,0,0,0,0.0,0,0.0
+fake low-volume breakout,fake_breakout,full_gate,0,0,0,0,0.0,0,0.0
+news spike volatility,news_spike,analyst_score_gate,3,2,0,2,0.0,-6.0,0.0
+news spike volatility,news_spike,full_gate,0,0,0,0,0.0,0,0.0

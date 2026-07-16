@@ -1,0 +1,11 @@
+{
+  "telegram_update_offset": 889882203,
+  "last_low_winrate_notice": "2026-07-16:5052901697:XAUUSD:low_winrate:今日",
+  "pause_new_entries_until": "2026-07-17T15:12:47",
+  "2026-07-15:sell:fail_count": 71,
+  "sell_locked_until": "2026-07-16T15:16:24",
+  "2026-07-15:buy:fail_count": 0,
+  "buy_locked_until": "2026-07-16T10:59:36",
+  "2026-07-16:buy:fail_count": 92,
+  "2026-07-16:sell:fail_count": 0
+}
